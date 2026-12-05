@@ -126,3 +126,40 @@ export type ActualizarPersonaje = Partial<
     | 'pos_y'
   >
 >
+
+export type NuevoLore = Pick<
+  LoreEntrada,
+  'pizarra_id' | 'titulo' | 'contenido' | 'visibilidad'
+> &
+  Partial<
+    Pick<
+      LoreEntrada,
+      | 'tipo_elemento'
+      | 'color'
+      | 'imagen_url'
+      | 'fecha_ic'
+      | 'pos_x'
+      | 'pos_y'
+    >
+  >
+
+export type ActualizarLore = Partial<
+  Pick<
+    LoreEntrada,
+    | 'titulo'
+    | 'contenido'
+    | 'visibilidad'
+    | 'tipo_elemento'
+    | 'color'
+    | 'imagen_url'
+    | 'fecha_ic'
+    | 'pos_x'
+    | 'pos_y'
+  >
+>
+
+export type NuevaRelacion = Pick<
+  Relacion,
+  'pizarra_id' | 'origen_id' | 'destino_id' | 'tipo'
+> &
+  Partial<Pick<Relacion, 'descripcion'>>

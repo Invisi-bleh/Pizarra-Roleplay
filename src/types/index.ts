@@ -1,11 +1,14 @@
 export type { Database } from './database'
 export type {
   ActualizarPersonaje,
+  ActualizarLore,
   EstadoIC,
   LoreEntrada,
   LoreParaPersonaje,
   MiembroPizarra,
   NuevaPizarra,
+  NuevaRelacion,
+  NuevoLore,
   NuevoPersonaje,
   Personaje,
   Pizarra,
